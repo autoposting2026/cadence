@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090B">
     <title>Cadence Cohort #1 — Brand Voice Onboarding</title>
     <meta name="description" content="Complete Step 2 of your Cadence Founding Member onboarding. Submit 2 to 3 of your best past posts so we can calibrate your executive Brand Voice Memory profile.">
 
-    <!-- Google Fonts: Instrument Serif (Editorial Headlines) & Inter (Crisp UI / Form Inputs) -->
+    <!-- Google Fonts: Instrument Serif (Editorial Headlines) & Plus Jakarta Sans (VibeVault UI / Form Inputs) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -18,72 +19,88 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
                         serif: ['"Instrument Serif"', 'Georgia', 'serif'],
                     },
                     colors: {
-                        paper: '#FAF9F6',
-                        ink: '#0F172A',
-                        muted: '#475569',
-                        hairline: '#E2E8F0',
+                        paper: '#09090B',          // VibeVault Obsidian Background
+                        card: '#141419',           // VibeVault Dark Surface
+                        surface: '#1C1C24',        // Elevated Surface / Hover
+                        ink: '#F8FAFC',            // Crisp White Primary Text
+                        muted: '#94A3B8',          // Slate Secondary Text
+                        hairline: '#27272F',       // Subtle Dark Border
                         brand: {
-                            DEFAULT: '#3730A3',
-                            hover: '#312E81',
-                            soft: '#EEF2FF',
-                            border: '#C7D2FE',
+                            DEFAULT: '#6366F1',    // VibeVault Electric Indigo
+                            hover: '#4F46E5',
+                            soft: 'rgba(99, 102, 241, 0.14)',
+                            border: 'rgba(99, 102, 241, 0.35)',
                         },
-                        slateexec: '#1E293B',
+                        mint: {
+                            DEFAULT: '#2DD4BF',    // VibeVault Cyber Mint
+                            hover: '#14B8A6',
+                            soft: 'rgba(45, 212, 191, 0.12)',
+                            border: 'rgba(45, 212, 191, 0.30)',
+                        },
+                        slateexec: '#1C1C24',
                     },
                     boxShadow: {
-                        'editorial': '0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -6px rgba(15, 23, 42, 0.06)',
-                        'editorial-lg': '0 4px 12px rgba(15, 23, 42, 0.05), 0 20px 44px -12px rgba(15, 23, 42, 0.10)',
+                        'editorial': '0 1px 2px rgba(0, 0, 0, 0.35), 0 12px 28px -8px rgba(0, 0, 0, 0.55)',
+                        'editorial-lg': '0 4px 16px rgba(0, 0, 0, 0.4), 0 24px 48px -12px rgba(0, 0, 0, 0.7)',
                     }
                 }
             }
         }
     </script>
+    <style>
+        body {
+            background-color: #09090B;
+            background-image:
+                radial-gradient(900px 520px at 14% 0%, rgba(99, 102, 241, 0.14), transparent 60%),
+                radial-gradient(820px 500px at 88% 8%, rgba(45, 212, 191, 0.10), transparent 55%);
+        }
+    </style>
 </head>
-<body class="bg-paper text-ink font-sans antialiased selection:bg-indigo-100 selection:text-indigo-950 overflow-x-hidden min-h-screen flex flex-col">
+<body class="bg-paper text-ink font-sans antialiased selection:bg-mint/25 selection:text-white overflow-x-hidden min-h-screen flex flex-col">
 
     <!-- =========================================================================
-         1. TOP HEADER BAR
+1. TOP HEADER BAR
          ========================================================================= -->
-    <header class="sticky top-0 z-40 w-full bg-paper/95 backdrop-blur-md border-b border-hairline">
+    <header class="sticky top-0 z-40 w-full bg-paper/85 backdrop-blur-xl border-b border-hairline">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[64px] py-2.5 flex flex-wrap items-center justify-between gap-3">
-            <!-- Custom SVG 'Cadence' Wave-C Logo Mark -->
+            <!-- Custom SVG 'Cadence' Wave-C Logo Mark (Obsidian, Indigo & Cyber Mint) -->
             <a href="https://vibevaultco.com/cadence/" class="inline-flex items-center gap-2.5 group focus:outline-none" aria-label="Return to Cadence Home">
                 <svg class="w-8 h-8 shrink-0 transition-transform duration-200 group-hover:scale-105" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                     <defs>
                         <linearGradient id="cadenceMarkBg" x1="2" y1="2" x2="34" y2="34" gradientUnits="userSpaceOnUse">
-                            <stop offset="0%" stop-color="#1E293B"/>
-                            <stop offset="100%" stop-color="#3730A3"/>
+                            <stop offset="0%" stop-color="#141419"/>
+                            <stop offset="100%" stop-color="#6366F1"/>
                         </linearGradient>
                         <linearGradient id="cadenceWaveStroke" x1="6" y1="18" x2="30" y2="18" gradientUnits="userSpaceOnUse">
-                            <stop offset="0%" stop-color="#C7D2FE"/>
-                            <stop offset="50%" stop-color="#FFFFFF"/>
-                            <stop offset="100%" stop-color="#A5B4FC"/>
+                            <stop offset="0%" stop-color="#2DD4BF"/>
+                            <stop offset="50%" stop-color="#F8FAFC"/>
+                            <stop offset="100%" stop-color="#2DD4BF"/>
                         </linearGradient>
                     </defs>
-                    <rect x="1" y="1" width="34" height="34" rx="9" fill="url(#cadenceMarkBg)"/>
+                    <rect x="1" y="1" width="34" height="34" rx="9" fill="url(#cadenceMarkBg)" stroke="#2DD4BF" stroke-opacity="0.35"/>
                     <!-- Sculpted Letter C -->
                     <path d="M24.2 12.1C22.7 10.6 20.6 9.7 18.2 9.7C13.4 9.7 9.7 13.4 9.7 18C9.7 22.6 13.4 26.3 18.2 26.3C20.6 26.3 22.7 25.4 24.2 23.9" stroke="#E0E7FF" stroke-width="2.5" stroke-linecap="round"/>
                     <!-- Voice Cadence Wave Passing Through C -->
                     <path d="M7.5 18.5C10.5 15.8 13.2 15.8 16.2 18.3C19.2 20.8 22.2 20.6 28.5 16.8" stroke="url(#cadenceWaveStroke)" stroke-width="2.1" stroke-linecap="round"/>
-                    <path d="M9.5 21.3C12.2 19.3 14.6 19.3 17.3 21.1C20.1 22.9 22.8 22.6 27.5 19.8" stroke="#A5B4FC" stroke-opacity="0.75" stroke-width="1.4" stroke-linecap="round"/>
+                    <path d="M9.5 21.3C12.2 19.3 14.6 19.3 17.3 21.1C20.1 22.9 22.8 22.6 27.5 19.8" stroke="#2DD4BF" stroke-opacity="0.75" stroke-width="1.4" stroke-linecap="round"/>
                 </svg>
                 <span class="font-serif text-[28px] tracking-tight text-ink leading-none">Cadence</span>
             </a>
 
             <!-- Right Status Pill + Support Link -->
             <div class="flex items-center gap-3 sm:gap-5">
-                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/90 text-[11px] sm:text-xs font-semibold text-emerald-900">
-                    <span class="w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-mint-soft border border-mint-border text-[11px] sm:text-xs font-semibold text-mint">
+                    <span class="w-2 h-2 rounded-full bg-mint shrink-0"></span>
                     <span>Payment Confirmed &middot; Cohort #1 Founding Member</span>
                 </span>
 
                 <a
                     href="mailto:hello@vibevaultco.com?subject=Cadence%20Cohort%20%231%20Onboarding%20Help"
-                    class="text-xs sm:text-sm font-medium text-muted hover:text-ink underline decoration-hairline underline-offset-4 transition-colors whitespace-nowrap"
+                    class="text-xs sm:text-sm font-medium text-muted hover:text-mint underline decoration-hairline underline-offset-4 transition-colors whitespace-nowrap"
                 >
                     Need help?
                 </a>
@@ -92,7 +109,7 @@
     </header>
 
     <!-- =========================================================================
-         2. MAIN CONTENT CONTAINER
+2. MAIN CONTENT CONTAINER
          ========================================================================= -->
     <main class="flex-grow py-12 sm:py-16">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -104,14 +121,14 @@
                 <!-- Hero & Progress Context -->
                 <div class="text-center mb-10 sm:mb-12">
                     <!-- Progress Stepper Pill -->
-                    <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-brand-soft border border-brand-border text-[11px] sm:text-xs font-semibold tracking-wider text-brand uppercase mb-6">
-                        <span class="w-1.5 h-1.5 rounded-full bg-brand"></span>
+                    <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-mint-soft border border-mint-border text-[11px] sm:text-xs font-semibold tracking-wider text-mint uppercase mb-6">
+                        <span class="w-1.5 h-1.5 rounded-full bg-mint"></span>
                         <span>STEP 2 OF 2 &middot; BRAND VOICE CALIBRATION</span>
                     </div>
 
                     <!-- Display H1 -->
                     <h1 class="font-serif text-4xl sm:text-5xl md:text-[56px] tracking-tight text-ink leading-[1.06] mb-5">
-                        Welcome to Cohort #1. <span class="italic text-brand">Let&rsquo;s clone your executive voice.</span>
+                        Welcome to Cohort #1. <span class="italic text-mint">Let&rsquo;s clone your executive voice.</span>
                     </h1>
 
                     <!-- Subheadline -->
@@ -121,7 +138,7 @@
                 </div>
 
                 <!-- Main Onboarding Form Card -->
-                <div class="bg-white border border-hairline rounded-2xl shadow-editorial p-6 sm:p-9 md:p-10">
+                <div class="bg-card border border-hairline rounded-2xl shadow-editorial p-6 sm:p-9 md:p-10">
                     <!-- Top Card Meta Bar -->
                     <div class="flex flex-wrap items-center justify-between gap-2 pb-5 mb-7 border-b border-hairline">
                         <div>
@@ -129,7 +146,7 @@
                             <p class="text-xs text-muted mt-0.5">Takes ~3 minutes &middot; Private &amp; confidential to your workspace</p>
                         </div>
                         <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-paper border border-hairline text-xs font-medium text-muted">
-                            <svg class="w-3.5 h-3.5 text-brand" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <svg class="w-3.5 h-3.5 text-mint" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
                             </svg>
                             <span>Encrypted Intake</span>
@@ -137,14 +154,14 @@
                     </div>
 
                     <!-- Inline Global Error Alert (Hidden by default) -->
-                    <div id="form-error-banner" class="hidden mb-6 p-4 rounded-xl bg-red-50 border border-red-200 text-red-900 text-sm" role="alert">
+                    <div id="form-error-banner" class="hidden mb-6 p-4 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-200 text-sm" role="alert">
                         <div class="flex items-start gap-2.5">
-                            <svg class="w-5 h-5 text-red-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <svg class="w-5 h-5 text-rose-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
                             </svg>
                             <div>
-                                <p class="font-semibold">Unable to submit calibration form</p>
-                                <p id="form-error-banner-text" class="text-xs text-red-800 mt-0.5">Please check your internet connection and try again, or email hello@vibevaultco.com.</p>
+                                <p class="font-semibold text-rose-200">Unable to submit calibration form</p>
+                                <p id="form-error-banner-text" class="text-xs text-rose-300 mt-0.5">Please check your internet connection and try again, or email hello@vibevaultco.com.</p>
                             </div>
                         </div>
                     </div>
@@ -162,9 +179,9 @@
                             <div>
                                 <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
                                     <label for="work-email" class="block text-xs font-semibold uppercase tracking-wider text-ink">
-                                        1. Work Email <span class="font-normal normal-case text-muted">(used at Stripe checkout)</span> <span class="text-red-600">*</span>
+1. Work Email <span class="font-normal normal-case text-muted">(used at Stripe checkout)</span> <span class="text-rose-400">*</span>
                                     </label>
-                                    <span id="email-prefilled-tag" class="hidden text-[11px] font-medium text-brand bg-brand-soft border border-brand-border px-2 py-0.5 rounded">
+                                    <span id="email-prefilled-tag" class="hidden text-[11px] font-medium text-mint bg-mint-soft border border-mint-border px-2 py-0.5 rounded">
                                         Prefilled from checkout
                                     </span>
                                 </div>
@@ -175,9 +192,9 @@
                                     required
                                     autocomplete="email"
                                     placeholder="name@advisoryfirm.com"
-                                    class="w-full px-4 py-3 text-sm sm:text-[15px] text-ink bg-white border border-hairline rounded-xl placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand/20 focus:border-brand transition-all"
+                                    class="w-full px-4 py-3 text-sm sm:text-[15px] text-ink bg-paper border border-hairline rounded-xl placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-mint/25 focus:border-mint transition-all"
                                 />
-                                <p id="error-work-email" class="hidden mt-1.5 text-xs font-medium text-red-700">
+                                <p id="error-work-email" class="hidden mt-1.5 text-xs font-medium text-rose-400">
                                     Please enter the work email address used for your Stripe checkout.
                                 </p>
                             </div>
@@ -186,7 +203,7 @@
                             <div class="space-y-3.5">
                                 <div>
                                     <label for="full-name" class="block text-xs font-semibold uppercase tracking-wider text-ink mb-1.5">
-                                        2. Full Name &amp; Primary Role <span class="text-red-600">*</span>
+2. Full Name &amp; Primary Role <span class="text-rose-400">*</span>
                                     </label>
                                     <input
                                         type="text"
@@ -195,9 +212,9 @@
                                         required
                                         autocomplete="name"
                                         placeholder="e.g., Marcus Vance"
-                                        class="w-full px-4 py-3 text-sm sm:text-[15px] text-ink bg-white border border-hairline rounded-xl placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand/20 focus:border-brand transition-all"
+                                        class="w-full px-4 py-3 text-sm sm:text-[15px] text-ink bg-paper border border-hairline rounded-xl placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-mint/25 focus:border-mint transition-all"
                                     />
-                                    <p id="error-full-name" class="hidden mt-1.5 text-xs font-medium text-red-700">
+                                    <p id="error-full-name" class="hidden mt-1.5 text-xs font-medium text-rose-400">
                                         Please enter your full name.
                                     </p>
                                 </div>
@@ -214,7 +231,7 @@
                                             role="radio"
                                             aria-checked="true"
                                             data-role-value="Fractional CFO"
-                                            class="role-pill px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand text-white border border-brand shadow-xs transition-all cursor-pointer"
+                                            class="role-pill px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand text-white border border-brand shadow-sm transition-all cursor-pointer"
                                         >
                                             Fractional CFO
                                         </button>
@@ -223,7 +240,7 @@
                                             role="radio"
                                             aria-checked="false"
                                             data-role-value="Fractional CMO"
-                                            class="role-pill px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-slate-100 text-ink border border-hairline transition-all cursor-pointer"
+                                            class="role-pill px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-surface text-ink border border-hairline transition-all cursor-pointer"
                                         >
                                             Fractional CMO
                                         </button>
@@ -232,7 +249,7 @@
                                             role="radio"
                                             aria-checked="false"
                                             data-role-value="Fractional CTO"
-                                            class="role-pill px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-slate-100 text-ink border border-hairline transition-all cursor-pointer"
+                                            class="role-pill px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-surface text-ink border border-hairline transition-all cursor-pointer"
                                         >
                                             Fractional CTO
                                         </button>
@@ -241,7 +258,7 @@
                                             role="radio"
                                             aria-checked="false"
                                             data-role-value="Fractional COO"
-                                            class="role-pill px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-slate-100 text-ink border border-hairline transition-all cursor-pointer"
+                                            class="role-pill px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-surface text-ink border border-hairline transition-all cursor-pointer"
                                         >
                                             Fractional COO
                                         </button>
@@ -250,7 +267,7 @@
                                             role="radio"
                                             aria-checked="false"
                                             data-role-value="Boutique Consultant"
-                                            class="role-pill px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-slate-100 text-ink border border-hairline transition-all cursor-pointer"
+                                            class="role-pill px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-surface text-ink border border-hairline transition-all cursor-pointer"
                                         >
                                             Boutique Consultant
                                         </button>
@@ -261,14 +278,14 @@
                             <!-- Field 3: LinkedIn Profile URL -->
                             <div>
                                 <label for="linkedin-url" class="block text-xs font-semibold uppercase tracking-wider text-ink mb-1.5">
-                                    3. LinkedIn Profile URL <span class="font-normal normal-case text-muted">(Optional &mdash; helps verify formatting style)</span>
+3. LinkedIn Profile URL <span class="font-normal normal-case text-muted">(Optional &mdash; helps verify formatting style)</span>
                                 </label>
                                 <input
                                     type="url"
                                     id="linkedin-url"
                                     name="linkedin_url"
                                     placeholder="https://www.linkedin.com/in/your-handle"
-                                    class="w-full px-4 py-3 text-sm sm:text-[15px] text-ink bg-white border border-hairline rounded-xl placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand/20 focus:border-brand transition-all"
+                                    class="w-full px-4 py-3 text-sm sm:text-[15px] text-ink bg-paper border border-hairline rounded-xl placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-mint/25 focus:border-mint transition-all"
                                 />
                             </div>
                         </div>
@@ -290,7 +307,7 @@
                             <div>
                                 <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
                                     <label for="sample-post-1" class="block text-xs font-semibold uppercase tracking-wider text-ink">
-                                        4. Sample Post #1 <span class="font-normal normal-case text-muted">(Your best-performing or most &ldquo;you&rdquo; LinkedIn post)</span> <span class="text-red-600">*</span>
+4. Sample Post #1 <span class="font-normal normal-case text-muted">(Your best-performing or most &ldquo;you&rdquo; LinkedIn post)</span> <span class="text-rose-400">*</span>
                                     </label>
                                     <span id="counter-sample-1" class="text-[11px] font-medium text-muted tabular-nums">
                                         0 words &middot; 0 chars
@@ -302,9 +319,9 @@
                                     rows="5"
                                     required
                                     placeholder="Paste your strongest past LinkedIn post here..."
-                                    class="w-full px-4 py-3 text-sm text-ink bg-white border border-hairline rounded-xl placeholder:text-slate-400 leading-relaxed focus:outline-none focus:ring-2 focus:ring-brand/20 focus:border-brand transition-all resize-y"
+                                    class="w-full px-4 py-3 text-sm text-ink bg-paper border border-hairline rounded-xl placeholder:text-slate-500 leading-relaxed focus:outline-none focus:ring-2 focus:ring-mint/25 focus:border-mint transition-all resize-y"
                                 ></textarea>
-                                <p id="error-sample-1" class="hidden mt-1.5 text-xs font-medium text-red-700">
+                                <p id="error-sample-1" class="hidden mt-1.5 text-xs font-medium text-rose-400">
                                     Please paste Sample Post #1 (at least 40 characters) so we can map your voice.
                                 </p>
                             </div>
@@ -313,7 +330,7 @@
                             <div>
                                 <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
                                     <label for="sample-post-2" class="block text-xs font-semibold uppercase tracking-wider text-ink">
-                                        5. Sample Post #2 <span class="font-normal normal-case text-muted">(Another post, newsletter, or executive memo)</span> <span class="text-red-600">*</span>
+5. Sample Post #2 <span class="font-normal normal-case text-muted">(Another post, newsletter, or executive memo)</span> <span class="text-rose-400">*</span>
                                     </label>
                                     <span id="counter-sample-2" class="text-[11px] font-medium text-muted tabular-nums">
                                         0 words &middot; 0 chars
@@ -325,9 +342,9 @@
                                     rows="5"
                                     required
                                     placeholder="Paste a second post, client memo excerpt, or contrarian take here..."
-                                    class="w-full px-4 py-3 text-sm text-ink bg-white border border-hairline rounded-xl placeholder:text-slate-400 leading-relaxed focus:outline-none focus:ring-2 focus:ring-brand/20 focus:border-brand transition-all resize-y"
+                                    class="w-full px-4 py-3 text-sm text-ink bg-paper border border-hairline rounded-xl placeholder:text-slate-500 leading-relaxed focus:outline-none focus:ring-2 focus:ring-mint/25 focus:border-mint transition-all resize-y"
                                 ></textarea>
-                                <p id="error-sample-2" class="hidden mt-1.5 text-xs font-medium text-red-700">
+                                <p id="error-sample-2" class="hidden mt-1.5 text-xs font-medium text-rose-400">
                                     Please paste Sample Post #2 (at least 40 characters) to cross-calibrate your cadence.
                                 </p>
                             </div>
@@ -336,7 +353,7 @@
                             <div>
                                 <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
                                     <label for="sample-post-3" class="block text-xs font-semibold uppercase tracking-wider text-ink">
-                                        6. Sample Post #3 <span class="font-normal normal-case text-muted">(Optional &mdash; adds extra precision to sentence rhythm)</span>
+6. Sample Post #3 <span class="font-normal normal-case text-muted">(Optional &mdash; adds extra precision to sentence rhythm)</span>
                                     </label>
                                     <span id="counter-sample-3" class="text-[11px] font-medium text-muted tabular-nums">
                                         0 words &middot; 0 chars
@@ -347,7 +364,7 @@
                                     name="sample_post_3"
                                     rows="4"
                                     placeholder="Optional: Paste a third sample post or board note for maximum voice accuracy..."
-                                    class="w-full px-4 py-3 text-sm text-ink bg-white border border-hairline rounded-xl placeholder:text-slate-400 leading-relaxed focus:outline-none focus:ring-2 focus:ring-brand/20 focus:border-brand transition-all resize-y"
+                                    class="w-full px-4 py-3 text-sm text-ink bg-paper border border-hairline rounded-xl placeholder:text-slate-500 leading-relaxed focus:outline-none focus:ring-2 focus:ring-mint/25 focus:border-mint transition-all resize-y"
                                 ></textarea>
                             </div>
                         </div>
@@ -360,7 +377,7 @@
                         <div class="space-y-4">
                             <div>
                                 <label class="block text-xs font-semibold uppercase tracking-wider text-ink mb-1">
-                                    7. Anti-Clich&eacute; Guardrails
+7. Anti-Clich&eacute; Guardrails
                                 </label>
                                 <p class="text-xs sm:text-sm text-muted">
                                     Click to toggle phrases and formatting habits permanently banned from your drafts:
@@ -373,9 +390,9 @@
                                     type="button"
                                     aria-pressed="true"
                                     data-phrase="In today's fast-paced landscape"
-                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-brand-soft text-brand border border-brand-border transition-all cursor-pointer"
+                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-mint-soft text-mint border border-mint-border transition-all cursor-pointer"
                                 >
-                                    <span class="chip-icon text-brand font-bold">&times;</span>
+                                    <span class="chip-icon font-bold">&times;</span>
                                     <span>&ldquo;In today&rsquo;s fast-paced landscape&rdquo;</span>
                                 </button>
 
@@ -383,9 +400,9 @@
                                     type="button"
                                     aria-pressed="true"
                                     data-phrase="Let's dive in"
-                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-brand-soft text-brand border border-brand-border transition-all cursor-pointer"
+                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-mint-soft text-mint border border-mint-border transition-all cursor-pointer"
                                 >
-                                    <span class="chip-icon text-brand font-bold">&times;</span>
+                                    <span class="chip-icon font-bold">&times;</span>
                                     <span>&ldquo;Let&rsquo;s dive in&rdquo;</span>
                                 </button>
 
@@ -393,9 +410,9 @@
                                     type="button"
                                     aria-pressed="true"
                                     data-phrase="Game-changer"
-                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-brand-soft text-brand border border-brand-border transition-all cursor-pointer"
+                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-mint-soft text-mint border border-mint-border transition-all cursor-pointer"
                                 >
-                                    <span class="chip-icon text-brand font-bold">&times;</span>
+                                    <span class="chip-icon font-bold">&times;</span>
                                     <span>&ldquo;Game-changer&rdquo;</span>
                                 </button>
 
@@ -403,9 +420,9 @@
                                     type="button"
                                     aria-pressed="true"
                                     data-phrase="Unlock potential"
-                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-brand-soft text-brand border border-brand-border transition-all cursor-pointer"
+                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-mint-soft text-mint border border-mint-border transition-all cursor-pointer"
                                 >
-                                    <span class="chip-icon text-brand font-bold">&times;</span>
+                                    <span class="chip-icon font-bold">&times;</span>
                                     <span>&ldquo;Unlock potential&rdquo;</span>
                                 </button>
 
@@ -413,9 +430,9 @@
                                     type="button"
                                     aria-pressed="true"
                                     data-phrase="Heavy emojis"
-                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-brand-soft text-brand border border-brand-border transition-all cursor-pointer"
+                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-mint-soft text-mint border border-mint-border transition-all cursor-pointer"
                                 >
-                                    <span class="chip-icon text-brand font-bold">&times;</span>
+                                    <span class="chip-icon font-bold">&times;</span>
                                     <span>Heavy emojis</span>
                                 </button>
 
@@ -423,9 +440,9 @@
                                     type="button"
                                     aria-pressed="true"
                                     data-phrase="Hashtag blocks"
-                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-brand-soft text-brand border border-brand-border transition-all cursor-pointer"
+                                    class="guardrail-chip inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-mint-soft text-mint border border-mint-border transition-all cursor-pointer"
                                 >
-                                    <span class="chip-icon text-brand font-bold">&times;</span>
+                                    <span class="chip-icon font-bold">&times;</span>
                                     <span>Hashtag blocks</span>
                                 </button>
                             </div>
@@ -433,14 +450,14 @@
                             <!-- Optional Custom Guardrail Input -->
                             <div class="pt-1">
                                 <label for="custom-avoid" class="block text-xs font-medium text-muted mb-1.5">
-                                    Custom phrases, buzzwords, or topics to never use <span class="text-slate-400">(Optional)</span>
+                                    Custom phrases, buzzwords, or topics to never use <span class="text-slate-500">(Optional)</span>
                                 </label>
                                 <input
                                     type="text"
                                     id="custom-avoid"
                                     name="custom_banned_phrases"
                                     placeholder="e.g., 'Thought leader', 'Synergy', 'Hustle', or specific client names..."
-                                    class="w-full px-4 py-2.5 text-sm text-ink bg-white border border-hairline rounded-xl placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand/20 focus:border-brand transition-all"
+                                    class="w-full px-4 py-2.5 text-sm text-ink bg-paper border border-hairline rounded-xl placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-mint/25 focus:border-mint transition-all"
                                 />
                             </div>
                         </div>
@@ -452,7 +469,7 @@
                             <button
                                 type="submit"
                                 id="submit-calibration-btn"
-                                class="w-full py-4 px-6 rounded-xl bg-brand hover:bg-brand-hover text-white font-semibold text-base transition-all shadow-editorial hover:shadow-editorial-lg flex items-center justify-center gap-2.5 cursor-pointer"
+                                class="w-full py-4 px-6 rounded-full bg-brand hover:bg-brand-hover text-white font-semibold text-base transition-all shadow-lg shadow-brand/25 hover:shadow-brand/40 flex items-center justify-center gap-2.5 cursor-pointer"
                             >
                                 <span id="submit-btn-text">Submit Samples &amp; Start Calibration &rarr;</span>
                                 <svg id="submit-btn-spinner" class="hidden w-5 h-5 animate-spin text-white" fill="none" viewBox="0 0 24 24" aria-hidden="true">
@@ -469,19 +486,19 @@
             </div>
 
             <!-- =====================================================================
-                 3. CONFIRMATION STATE (SHOWN SMOOTHLY ON SUCCESSFUL SUBMISSION)
+3. CONFIRMATION STATE (SHOWN SMOOTHLY ON SUCCESSFUL SUBMISSION)
                  ===================================================================== -->
             <div id="confirmation-state" class="hidden">
-                <div class="bg-white border border-hairline rounded-2xl shadow-editorial-lg p-7 sm:p-10 md:p-12">
+                <div class="bg-card border border-hairline rounded-2xl shadow-editorial-lg p-7 sm:p-10 md:p-12">
                     <!-- Executive Receipt Header -->
                     <div class="text-center pb-8 mb-8 border-b border-hairline">
-                        <div class="w-12 h-12 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 flex items-center justify-center mx-auto mb-5">
+                        <div class="w-12 h-12 rounded-full bg-mint-soft border border-mint-border text-mint flex items-center justify-center mx-auto mb-5">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
                             </svg>
                         </div>
 
-                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-soft border border-brand-border text-[11px] font-semibold uppercase tracking-wider text-brand mb-3">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-soft border border-brand-border text-[11px] font-semibold uppercase tracking-wider text-indigo-300 mb-3">
                             <span>Cohort #1 Calibration Receipt</span>
                         </div>
 
@@ -504,7 +521,7 @@
                             </div>
                             <div class="p-3.5 rounded-xl bg-paper border border-hairline">
                                 <p class="text-[11px] font-semibold uppercase tracking-wider text-muted">Founding Plan</p>
-                                <p class="text-xs sm:text-sm font-semibold text-brand mt-0.5">&euro;24.50/mo Locked For Life</p>
+                                <p class="text-xs sm:text-sm font-semibold text-mint mt-0.5">&euro;24.50/mo Locked For Life</p>
                             </div>
                         </div>
                     </div>
@@ -523,8 +540,8 @@
                                 </div>
                                 <div>
                                     <div class="flex flex-wrap items-center gap-2 mb-1">
-                                        <span class="text-xs font-semibold uppercase tracking-wider text-brand">Within 24 Hours</span>
-                                        <span class="text-slate-300">&middot;</span>
+                                        <span class="text-xs font-semibold uppercase tracking-wider text-mint">Within 24 Hours</span>
+                                        <span class="text-white/20">&middot;</span>
                                         <h4 class="text-sm sm:text-base font-semibold text-ink">Manual Linguistic &amp; Formatting Extraction</h4>
                                     </div>
                                     <p class="text-xs sm:text-sm text-muted leading-relaxed">
@@ -540,8 +557,8 @@
                                 </div>
                                 <div>
                                     <div class="flex flex-wrap items-center gap-2 mb-1">
-                                        <span class="text-xs font-semibold uppercase tracking-wider text-brand">Before Launch</span>
-                                        <span class="text-slate-300">&middot;</span>
+                                        <span class="text-xs font-semibold uppercase tracking-wider text-mint">Before Launch</span>
+                                        <span class="text-white/20">&middot;</span>
                                         <h4 class="text-sm sm:text-base font-semibold text-ink">Private Workspace Invite &amp; Calibration Test Drafts</h4>
                                     </div>
                                     <p class="text-xs sm:text-sm text-muted leading-relaxed">
@@ -552,13 +569,13 @@
 
                             <!-- Timeline Step 3 -->
                             <div class="flex items-start gap-4 p-4 sm:p-5 rounded-xl bg-paper border border-hairline">
-                                <div class="w-8 h-8 rounded-lg bg-slateexec text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+                                <div class="w-8 h-8 rounded-lg bg-mint text-paper text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
                                     3
                                 </div>
                                 <div>
                                     <div class="flex flex-wrap items-center gap-2 mb-1">
-                                        <span class="text-xs font-semibold uppercase tracking-wider text-slateexec">Cohort #1 Kickoff</span>
-                                        <span class="text-slate-300">&middot;</span>
+                                        <span class="text-xs font-semibold uppercase tracking-wider text-mint">Cohort #1 Kickoff</span>
+                                        <span class="text-white/20">&middot;</span>
                                         <h4 class="text-sm sm:text-base font-semibold text-ink">Optional 15-Minute 1-on-1 Fine-Tuning Session</h4>
                                     </div>
                                     <p class="text-xs sm:text-sm text-muted leading-relaxed">
@@ -573,7 +590,7 @@
                     <div class="text-center">
                         <a
                             href="https://vibevaultco.com/cadence/"
-                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3.5 rounded-xl bg-slateexec hover:bg-slate-900 text-white font-semibold text-sm sm:text-base transition-colors shadow-sm"
+                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3.5 rounded-full bg-surface hover:bg-white/10 border border-hairline hover:border-mint/40 text-ink font-semibold text-sm sm:text-base transition-colors shadow-sm"
                         >
                             <span>&larr; Return to Cadence Home</span>
                         </a>
@@ -585,16 +602,20 @@
     </main>
 
     <!-- =========================================================================
-         4. MINIMAL EDITORIAL FOOTER
+4. MINIMAL EDITORIAL FOOTER
          ========================================================================= -->
-    <footer class="bg-white border-t border-hairline py-8 mt-auto">
+    <footer class="bg-paper border-t border-hairline py-8 mt-auto">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
             <div class="flex items-center gap-2">
-                <span class="font-serif text-lg text-ink leading-none">Cadence</span>
-                <span class="text-slate-300">|</span>
+                <span class="font-serif text-lg text-ink leading-none">Cadence<span class="text-mint">.</span></span>
+                <span class="text-white/20">|</span>
                 <span>Cohort #1 Founding Member Onboarding</span>
             </div>
-            <p>&copy; 2026 Cadence AI &middot; Built for Fractional Leaders</p>
+            <div class="flex items-center gap-3">
+                <a href="https://vibevaultco.com/" class="text-slate-300 hover:text-mint transition-colors font-medium">vibevaultco.com</a>
+                <span class="text-white/20">&middot;</span>
+                <p>&copy; 2026 Cadence AI &middot; Built for Fractional Leaders</p>
+            </div>
         </div>
     </footer>
 
@@ -644,11 +665,11 @@
                         const isActive = btn === pill;
                         btn.setAttribute("aria-checked", String(isActive));
                         if (isActive) {
-                            btn.classList.add("bg-brand", "text-white", "border-brand", "shadow-xs", "font-semibold");
-                            btn.classList.remove("bg-paper", "hover:bg-slate-100", "text-ink", "border-hairline", "font-medium");
+                            btn.classList.add("bg-brand", "text-white", "border-brand", "shadow-sm", "font-semibold");
+                            btn.classList.remove("bg-paper", "hover:bg-surface", "text-ink", "border-hairline", "font-medium");
                         } else {
-                            btn.classList.remove("bg-brand", "text-white", "border-brand", "shadow-xs", "font-semibold");
-                            btn.classList.add("bg-paper", "hover:bg-slate-100", "text-ink", "border-hairline", "font-medium");
+                            btn.classList.remove("bg-brand", "text-white", "border-brand", "shadow-sm", "font-semibold");
+                            btn.classList.add("bg-paper", "hover:bg-surface", "text-ink", "border-hairline", "font-medium");
                         }
                     });
                 });
@@ -685,12 +706,12 @@
 
                     const iconEl = chip.querySelector(".chip-icon");
                     if (nextPressed) {
-                        chip.classList.add("bg-brand-soft", "text-brand", "border-brand-border");
-                        chip.classList.remove("bg-paper", "text-muted", "border-hairline", "opacity-75");
+                        chip.classList.add("bg-mint-soft", "text-mint", "border-mint-border");
+                        chip.classList.remove("bg-paper", "text-muted", "border-hairline", "opacity-70");
                         if (iconEl) iconEl.textContent = "×";
                     } else {
-                        chip.classList.remove("bg-brand-soft", "text-brand", "border-brand-border");
-                        chip.classList.add("bg-paper", "text-muted", "border-hairline", "opacity-75");
+                        chip.classList.remove("bg-mint-soft", "text-mint", "border-mint-border");
+                        chip.classList.add("bg-paper", "text-muted", "border-hairline", "opacity-70");
                         if (iconEl) iconEl.textContent = "+";
                     }
                 });
