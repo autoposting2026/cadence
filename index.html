@@ -6,6 +6,7 @@
     <meta name="theme-color" content="#09090B">
     <title>Cadence — Founding Member Pre-Order | AI LinkedIn Ghostwriter for Fractional Executives</title>
     <meta name="description" content="AI LinkedIn posts that actually sound like you. Reserve 1 of 20 Founding Member spots at €24.50/mo locked for life — 100% refundable anytime before launch.">
+    <link rel="canonical" href="https://vibevaultco.com/cadence/">
 
     <!-- Google Fonts: Instrument Serif (Editorial Headlines) & Plus Jakarta Sans (VibeVault UI / Body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -67,6 +68,49 @@
             background-color: #141419;
             color: #F8FAFC;
         }
+
+        /* Integrated dark-glass GTranslate pill inside the top navbar */
+        .gtranslate_wrapper {
+            display: inline-flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+        .gtranslate_wrapper select.gt_selector {
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            background-color: rgba(20, 20, 25, 0.9);
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%232DD4BF' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 0.72rem center;
+            background-size: 12px;
+            color: #F8FAFC;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 999px;
+            padding: 0.44rem 2.05rem 0.44rem 0.88rem;
+            font-family: inherit;
+            font-size: 0.84rem;
+            font-weight: 600;
+            line-height: 1.2;
+            cursor: pointer;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+            max-width: 148px;
+        }
+        .gtranslate_wrapper select.gt_selector:hover,
+        .gtranslate_wrapper select.gt_selector:focus {
+            outline: none;
+            border-color: rgba(45, 212, 191, 0.65);
+            box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.14);
+            background-color: rgba(28, 28, 36, 0.98);
+        }
+        @media (max-width: 639px) {
+            .gtranslate_wrapper select.gt_selector {
+                max-width: 108px;
+                padding: 0.38rem 1.7rem 0.38rem 0.7rem;
+                background-position: right 0.55rem center;
+                font-size: 0.76rem;
+            }
+        }
     </style>
 </head>
 <body class="bg-paper text-ink font-sans antialiased selection:bg-mint/25 selection:text-white overflow-x-hidden">
@@ -95,30 +139,32 @@
 2. STICKY MINIMAL HEADER
          ========================================================================= -->
     <header class="sticky top-0 z-40 w-full bg-paper/85 backdrop-blur-xl border-b border-hairline">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
             <!-- Brand Logo: Cadence in Instrument Serif with Cyber Mint dot -->
-            <a href="#" class="flex items-baseline gap-1 group focus:outline-none">
+            <a href="#" class="flex items-baseline gap-1 group focus:outline-none shrink-0 notranslate">
                 <span class="font-serif text-3xl tracking-tight text-ink leading-none">Cadence</span>
                 <span class="w-2 h-2 rounded-full bg-mint inline-block mb-0.5 group-hover:scale-110 transition-transform" aria-hidden="true"></span>
             </a>
 
             <!-- Desktop Navigation Links -->
             <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-stonebody" aria-label="Main navigation">
-                <a href="https://vibevaultco.com/" class="text-mint hover:text-teal-300 font-semibold transition-colors">&larr; VibeVault</a>
-                <a href="#voice-comparison" class="hover:text-ink transition-colors">Voice Comparison</a>
-                <a href="#how-it-works" class="hover:text-ink transition-colors">How It Works</a>
-                <a href="#roi-calculator" class="hover:text-ink transition-colors">ROI Calculator</a>
-                <a href="#founding-offer" class="hover:text-ink transition-colors">Founding Offer</a>
-                <a href="#faq" class="hover:text-ink transition-colors">FAQ</a>
+                <a href="https://vibevaultco.com/" class="text-mint hover:text-teal-300 font-semibold transition-colors whitespace-nowrap">&larr; <span class="notranslate">VibeVault</span></a>
+                <a href="#voice-comparison" class="hover:text-ink transition-colors whitespace-nowrap">Voice Comparison</a>
+                <a href="#how-it-works" class="hover:text-ink transition-colors whitespace-nowrap">How It Works</a>
+                <a href="#roi-calculator" class="hover:text-ink transition-colors whitespace-nowrap">ROI Calculator</a>
+                <a href="#founding-offer" class="hover:text-ink transition-colors whitespace-nowrap">Founding Offer</a>
+                <a href="#faq" class="hover:text-ink transition-colors whitespace-nowrap">FAQ</a>
             </nav>
 
-            <!-- CTA + Mobile Menu Trigger -->
-            <div class="flex items-center gap-2.5">
+            <!-- Language Switcher + CTA + Mobile Menu Trigger -->
+            <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+                <div class="gtranslate_wrapper" aria-label="Language switcher"></div>
+
                 <button
                     type="button"
                     data-modal-mode="preorder"
                     data-cta-source="header-nav"
-                    class="open-modal-btn inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-primary hover:bg-primary-hover rounded-full transition-all shadow-lg shadow-primary/20 cursor-pointer"
+                    class="open-modal-btn hidden sm:inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-primary hover:bg-primary-hover rounded-full transition-all shadow-lg shadow-primary/20 cursor-pointer whitespace-nowrap"
                 >
                     Reserve Founding Spot
                 </button>
@@ -126,7 +172,7 @@
                 <button
                     type="button"
                     id="mobile-menu-toggle"
-                    class="lg:hidden p-2.5 rounded-lg text-stonebody hover:text-ink hover:bg-white/5 transition-colors cursor-pointer"
+                    class="lg:hidden p-2 rounded-lg text-stonebody hover:text-ink hover:bg-white/5 transition-colors cursor-pointer"
                     aria-label="Open navigation menu"
                     aria-expanded="false"
                 >
@@ -139,12 +185,20 @@
 
         <!-- Mobile Dropdown Navigation -->
         <div id="mobile-menu" class="hidden lg:hidden border-t border-hairline bg-card px-4 py-3 space-y-1 shadow-editorial">
-            <a href="https://vibevaultco.com/" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-mint hover:bg-white/5">&larr; VibeVault</a>
+            <a href="https://vibevaultco.com/" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-mint hover:bg-white/5">&larr; <span class="notranslate">VibeVault</span></a>
             <a href="#voice-comparison" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-stonebody hover:text-ink hover:bg-white/5">Voice Comparison</a>
             <a href="#how-it-works" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-stonebody hover:text-ink hover:bg-white/5">How It Works</a>
             <a href="#roi-calculator" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-stonebody hover:text-ink hover:bg-white/5">ROI Calculator</a>
             <a href="#founding-offer" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-stonebody hover:text-ink hover:bg-white/5">Founding Offer</a>
             <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-stonebody hover:text-ink hover:bg-white/5">FAQ</a>
+            <button
+                type="button"
+                data-modal-mode="preorder"
+                data-cta-source="mobile-menu"
+                class="open-modal-btn sm:hidden mt-2 w-full py-2.5 px-4 rounded-full bg-primary hover:bg-primary-hover text-white text-sm font-semibold transition-colors cursor-pointer"
+            >
+                Reserve Founding Spot
+            </button>
         </div>
     </header>
 
@@ -363,9 +417,9 @@
                                 <!-- Realistic LinkedIn Post Card -->
                                 <div class="bg-card border border-hairline rounded-xl p-5">
                                     <div class="flex items-center gap-3 mb-4 opacity-75">
-                                        <div id="gpt-avatar" class="w-10 h-10 rounded-full bg-surface border border-hairline text-stonebody flex items-center justify-center text-xs font-semibold shrink-0"></div>
+                                        <div id="gpt-avatar" class="w-10 h-10 rounded-full bg-surface border border-hairline text-stonebody flex items-center justify-center text-xs font-semibold shrink-0 notranslate"></div>
                                         <div class="min-w-0">
-                                            <p id="gpt-name" class="text-sm font-semibold text-ink truncate"></p>
+                                            <p id="gpt-name" class="text-sm font-semibold text-ink truncate notranslate"></p>
                                             <p id="gpt-headline" class="text-xs text-stonebody truncate"></p>
                                         </div>
                                     </div>
@@ -395,9 +449,9 @@
                                 <!-- Realistic LinkedIn Post Card -->
                                 <div class="bg-paper/80 border border-mint/30 rounded-xl p-5 shadow-sm">
                                     <div class="flex items-center gap-3 mb-4">
-                                        <div id="cadence-avatar" class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center text-xs font-semibold shrink-0"></div>
+                                        <div id="cadence-avatar" class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center text-xs font-semibold shrink-0 notranslate"></div>
                                         <div class="min-w-0">
-                                            <p id="cadence-name" class="text-sm font-semibold text-ink truncate"></p>
+                                            <p id="cadence-name" class="text-sm font-semibold text-ink truncate notranslate"></p>
                                             <p id="cadence-headline" class="text-xs text-stonebody truncate"></p>
                                         </div>
                                     </div>
@@ -429,7 +483,7 @@
                         Meet your AI Ghostwriter <span class="italic text-mint">that actually knows you.</span>
                     </h2>
                     <p class="text-base sm:text-lg text-stonebody leading-relaxed">
-                        No endless prompt templates. Cadence learns directly from your real writing so every draft sounds like it came straight from your desk.
+                        No endless prompt templates. <span class="notranslate">Cadence</span> learns directly from your real writing so every draft sounds like it came straight from your desk.
                     </p>
                 </div>
 
@@ -466,7 +520,7 @@
                             </div>
                             <h3 class="text-lg font-semibold text-ink mb-3">Voice DNA Mapping</h3>
                             <p class="text-sm sm:text-[15px] text-stonebody leading-relaxed">
-                                Cadence analyzes your vocabulary, sentence cadence, formatting habits, and contrarian stances&mdash;locking out banned AI buzzwords permanently.
+                                <span class="notranslate">Cadence</span> analyzes your vocabulary, sentence cadence, formatting habits, and contrarian stances&mdash;locking out banned AI buzzwords permanently.
                             </p>
                         </div>
                     </div>
@@ -502,7 +556,7 @@
                     <div class="lg:col-span-5">
                         <p class="text-xs font-semibold uppercase tracking-widest text-mint mb-3">The Executive Math</p>
                         <h2 class="font-serif text-4xl sm:text-5xl text-ink leading-[1.08] mb-5">
-                            One saved hour pays for <span class="italic text-mint">nine months</span> of Cadence.
+                            One saved hour pays for <span class="italic text-mint">nine months</span> of <span class="notranslate">Cadence</span>.
                         </h2>
                         <p class="text-base text-stonebody leading-relaxed mb-7">
                             Adjust your billing rate and weekly writing time to see what LinkedIn content creation actually costs your practice today&mdash;before even counting a single inbound fractional retainer.
@@ -672,7 +726,7 @@
                         <p class="text-xs font-semibold uppercase tracking-wider text-mint mb-2">Week 4</p>
                         <h3 class="text-base font-semibold text-ink mb-2">Full v1.0 Public Launch</h3>
                         <p class="text-sm text-stonebody leading-relaxed">
-                            Cadence opens publicly at &euro;49/mo. Your founding Month 1 officially begins here&mdash;at &euro;24.50/mo locked for life.
+                            <span class="notranslate">Cadence</span> opens publicly at &euro;49/mo. Your founding Month 1 officially begins here&mdash;at &euro;24.50/mo locked for life.
                         </p>
                     </div>
                 </div>
@@ -817,13 +871,13 @@
                             class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 text-sm sm:text-base font-semibold text-ink hover:bg-surface/60 transition-colors cursor-pointer"
                             aria-expanded="true"
                         >
-                            <span>When does Cadence launch?</span>
+                            <span>When does <span class="notranslate">Cadence</span> launch?</span>
                             <svg class="faq-chevron w-4 h-4 text-mint transition-transform duration-200 rotate-180 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
                             </svg>
                         </button>
                         <div class="faq-panel px-6 pb-5 text-sm text-stonebody leading-relaxed">
-                            Cadence v1.0 launches within <strong class="font-medium text-ink js-launch-label">30 Days from Enrollment</strong>. Founding Members begin voice calibration in Weeks 1&ndash;2, receive early Private Beta access plus a 15-minute live setup call in Week 3, and transition seamlessly into the full public release in Week 4.
+                            <span class="notranslate">Cadence</span> v1.0 launches within <strong class="font-medium text-ink js-launch-label">30 Days from Enrollment</strong>. Founding Members begin voice calibration in Weeks 1&ndash;2, receive early Private Beta access plus a 15-minute live setup call in Week 3, and transition seamlessly into the full public release in Week 4.
                         </div>
                     </div>
 
@@ -874,7 +928,7 @@
                             </svg>
                         </button>
                         <div class="faq-panel hidden px-6 pb-5 text-sm text-stonebody leading-relaxed">
-                            Custom GPTs drift back toward generic internet defaults within a few messages, overusing buzzwords like &ldquo;delve,&rdquo; &ldquo;game-changer,&rdquo; and &ldquo;in today&rsquo;s landscape.&rdquo; Cadence runs a structured multi-pass Brand Voice Memory pipeline: it extracts your syntactic rhythm, enforces strict negative-phrase guardrails, retrieves matching past examples on every generation, and formats specifically for executive LinkedIn readability.
+                            Custom GPTs drift back toward generic internet defaults within a few messages, overusing buzzwords like &ldquo;delve,&rdquo; &ldquo;game-changer,&rdquo; and &ldquo;in today&rsquo;s landscape.&rdquo; <span class="notranslate">Cadence</span> runs a structured multi-pass Brand Voice Memory pipeline: it extracts your syntactic rhythm, enforces strict negative-phrase guardrails, retrieves matching past examples on every generation, and formats specifically for executive LinkedIn readability.
                         </div>
                     </div>
 
@@ -936,16 +990,16 @@
     <footer class="bg-paper py-10">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stonebody">
             <div class="flex items-center gap-2">
-                <span class="font-serif text-xl text-ink leading-none">Cadence<span class="text-mint">.</span></span>
+                <span class="font-serif text-xl text-ink leading-none notranslate">Cadence<span class="text-mint">.</span></span>
                 <span class="text-white/20">|</span>
                 <span>Brand Voice Memory Engine for Fractional Executives</span>
             </div>
 
             <div class="flex items-center gap-4">
-                <a href="https://vibevaultco.com/" class="text-slate-300 hover:text-mint transition-colors font-medium">vibevaultco.com</a>
+                <a href="https://vibevaultco.com/" class="text-slate-300 hover:text-mint transition-colors font-medium notranslate">vibevaultco.com</a>
                 <span class="text-white/20">&middot;</span>
                 <p id="founder-tracker-trigger" class="select-none cursor-default">
-                    &copy; 2026 Cadence AI. All rights reserved.
+                    &copy; 2026 <span class="notranslate">Cadence AI</span>. All rights reserved.
                 </p>
             </div>
         </div>
@@ -969,7 +1023,7 @@
             <!-- Modal Header + Mode Switcher Tabs -->
             <div class="px-6 pt-5 pb-4 bg-paper border-b border-hairline">
                 <div class="flex items-center justify-between mb-4">
-                    <div class="flex items-baseline gap-1">
+                    <div class="flex items-baseline gap-1 notranslate">
                         <span class="font-serif text-2xl text-ink leading-none">Cadence</span>
                         <span class="w-1.5 h-1.5 rounded-full bg-mint inline-block"></span>
                     </div>
@@ -1157,7 +1211,7 @@
                         Get Notified When Doors Open
                     </h3>
                     <p class="text-sm text-stonebody leading-relaxed mb-5">
-                        Not ready to pre-order today? Leave your work email and we will send one clean note when Cadence v1.0 opens publicly.
+                        Not ready to pre-order today? Leave your work email and we will send one clean note when <span class="notranslate">Cadence</span> v1.0 opens publicly.
                     </p>
 
                     <form id="waitlist-form" class="space-y-4" novalidate>
@@ -1216,7 +1270,7 @@
                     <p class="text-xs font-semibold uppercase tracking-wider text-mint mb-1.5">Waitlist Confirmed</p>
                     <h3 class="font-serif text-3xl text-ink mb-3">You&rsquo;re on the Launch List</h3>
                     <p class="text-sm text-stonebody leading-relaxed mb-6">
-                        We&rsquo;ve added <strong id="wl-confirmed-email" class="text-ink font-semibold"></strong> to the Cadence v1.0 announcement list. You&rsquo;ll hear from us as soon as public doors open.
+                        We&rsquo;ve added <strong id="wl-confirmed-email" class="text-ink font-semibold notranslate"></strong> to the <span class="notranslate">Cadence</span> v1.0 announcement list. You&rsquo;ll hear from us as soon as public doors open.
                     </p>
                     <button
                         type="button"
@@ -1232,7 +1286,7 @@
     <!-- =========================================================================
          BUILT-IN FOUNDER VALIDATION TRACKER MODAL (Ctrl+Shift+A or 5x Footer Click)
          ========================================================================= -->
-    <div id="founder-tracker-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="founder-tracker-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 notranslate">
         <div id="founder-tracker-backdrop" class="fixed inset-0 bg-black/75 backdrop-blur-sm"></div>
 
         <div class="relative z-10 w-full max-w-3xl bg-card border border-hairline rounded-2xl shadow-editorial-lg p-6 sm:p-7 max-h-[90vh] overflow-y-auto">
@@ -1753,6 +1807,10 @@ Clean architecture is a tool for commercial speed, not an art project.`,
                 currentCtaSource = source || "cta";
                 recordModalOpen();
 
+                // Close mobile menu if open
+                mobileMenu.classList.add("hidden");
+                mobileMenuToggle.setAttribute("aria-expanded", "false");
+
                 // Reset views & errors cleanly
                 preorderFormView.classList.remove("hidden");
                 preorderSuccessView.classList.add("hidden");
@@ -2186,5 +2244,8 @@ Clean architecture is a tool for commercial speed, not an art project.`,
             });
         });
     </script>
+
+    <!-- Smart Browser + Location Auto-Translate (GTranslate Dropdown) -->
+    <script src="/assets/js/auto-translate.js?v=1" defer></script>
 </body>
 </html>
